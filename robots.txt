@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://bavsriu.github.io/bavsriu/sitemap.txt
